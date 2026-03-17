@@ -1,12 +1,12 @@
 @extends('layouts.masterLayout')
 
-@section('title', 'Export - Zen-X')
+@section('title', 'Export - E-Com')
 
 @section('content')
     <!-- Banner Section -->
     <section class="position-relative text-center overflow-hidden bg-dark export-banner"
         style="min-height: 90vh; padding: 60px 15px; background: linear-gradient(135deg, #1e272e, #485460);">
-        <img src="{{ asset('images/export-banner.jpg') }}" alt="Zen-X Export Banner"
+        <img src="{{ asset('images/export-banner.jpg') }}" alt="E-Com Export Banner"
             class="position-absolute top-0 start-0 w-100 h-100 object-fit-cover"
             onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" style="z-index: 0;">
         <div class="position-absolute top-0 start-0 w-100 h-100 bg-fallback"
@@ -14,7 +14,7 @@
         <div class="position-absolute top-0 start-0 w-100 h-100 bg-overlay"
             style="background: rgba(0, 0, 0, 0.4); z-index: 1;"></div>
         <div class="d-flex flex-column justify-content-center align-items-center h-100 position-relative z-2">
-            <h1 class="display-4 fw-bold text-white mb-3" style="text-shadow: 2px 2px 10px rgba(0,0,0,0.8);">Export at Zen-X</h1>
+            <h1 class="display-4 fw-bold text-white mb-3" style="text-shadow: 2px 2px 10px rgba(0,0,0,0.8);">Export at E-Com</h1>
             <p class="lead text-white fw-semibold" style="max-width: 600px; font-size: clamp(1rem, 2.5vw, 1.2rem); text-shadow: 1px 1px 5px rgba(0,0,0,0.7);">
                 Explore our extensive export operations, global market presence, and commitment to quality as of 03:37 PM IST on Wednesday, October 08, 2025.
             </p>
@@ -27,7 +27,7 @@
             <h2 class="fw-bold text-dark" style="font-size: clamp(1.8rem, 3vw, 2.5rem);">Export Details</h2>
             <div class="mx-auto mb-4" style="width: 80px; height: 3px; background-color: #007bff; border-radius: 2px;"></div>
             <p class="text-muted" style="max-width: 700px; margin: 0 auto; font-size: clamp(1rem, 1.5vw, 1.1rem);">
-                Welcome to the Export page of Zen-X. This section provides an in-depth look at our international export strategies, product distribution across 20+ countries, and partnerships that drive our global success. Updated as of 03:37 PM IST on Wednesday, October 08, 2025.
+                Welcome to the Export page of E-Com. This section provides an in-depth look at our international export strategies, product distribution across 20+ countries, and partnerships that drive our global success. Updated as of 03:37 PM IST on Wednesday, October 08, 2025.
             </p>
         </div>
 
@@ -38,7 +38,7 @@
                     <div class="card-body text-center d-flex flex-column justify-content-between">
                         <div>
                             <h5 class="fw-bold mb-3" style="font-size: clamp(1.2rem, 2vw, 1.5rem);">Global Reach</h5>
-                            <p class="text-muted" style="font-size: clamp(0.9rem, 1.5vw, 1rem);">Zen-X exports to over 20 countries, including the USA, UK, Japan, and India, supported by a robust logistics network ensuring timely deliveries.</p>
+                            <p class="text-muted" style="font-size: clamp(0.9rem, 1.5vw, 1rem);">E-Com exports to over 20 countries, including the USA, UK, Japan, and India, supported by a robust logistics network ensuring timely deliveries.</p>
                         </div>
                         <a href="#global-reach" class="btn btn-outline-primary mt-3" style="font-size: clamp(0.8rem, 1.5vw, 1rem);">Learn More</a>
                     </div>
@@ -129,7 +129,7 @@
                                     </tbody>
                                 </table>
                             </div>
-                            <p class="text-muted text-center mt-3" style="font-size: clamp(0.9rem, 1.5vw, 1rem);">Data reflects Zen-X's export performance as of October 08, 2025, subject to annual audits.</p>
+                            <p class="text-muted text-center mt-3" style="font-size: clamp(0.9rem, 1.5vw, 1rem);">Data reflects E-Com's export performance as of October 08, 2025, subject to annual audits.</p>
                         </div>
                     </div>
                 </div>

@@ -11,8 +11,18 @@ class UserProductController extends Controller
 {
     public function index()
     {
-        $products = Product::latest()->get(); // All products
+        // $products = Product::latest()->get(); // All products
         // return view('frontend.pages.all-products', compact('products'));
+        $products = Product::latest()->get()->map(function ($product) {
+
+            $product->thumbnail = asset('storage/' . $product->thumbnail);
+
+            $product->images = collect(json_decode($product->images))->map(function ($img) {
+                return asset('storage/' . $img);
+            });
+
+            return $product;
+        });
         return response()->json([
             'status' => true,
             'message' => 'Products fetched successfully',

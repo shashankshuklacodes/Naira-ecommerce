@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Zen-X Admin Login</title>
+    <title>E-Com Admin Login</title>
     <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
     <style>
@@ -99,7 +99,7 @@
 
 <body>
     <div class="login-card text-center">
-        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Zen-X Admin Logo"
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="E-Com Admin Logo"
             class="login-logo mx-auto">
         <h3 class="text-2xl font-bold text-blue-900 mb-6">Admin Login</h3>
 

@@ -1,6 +1,6 @@
 @extends('layouts.masterLayout')
 
-@section('title', 'Blogs - Zen-X')
+@section('title', 'Blogs - E-Com')
 
 @section('content')
 

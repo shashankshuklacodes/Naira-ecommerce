@@ -1,6 +1,6 @@
 @extends('layouts.masterLayout')
 
-@section('title', 'My Wishlist - ZEN-X')
+@section('title', 'My Wishlist - E-Com')
 
 @section('content')
     <div class="container py-5">

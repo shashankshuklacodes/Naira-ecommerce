@@ -10,6 +10,12 @@ use App\Http\Controllers\OrderController;
 use App\Http\Controllers\ProfileController;
 use App\Http\Controllers\UserProductController;
 use App\Http\Controllers\WishlistController;
+//controllers made by me 
+use App\Http\Controllers\Api\BannerSliderApiController;
+use App\Http\Controllers\Api\FooterApiController;
+use App\Http\Controllers\Api\OnTrendPickApiController;
+
+
 use App\Models\User;
 use Illuminate\Support\Facades\Route;
 
@@ -18,6 +24,12 @@ Route::get('/', function () {
 });
 
 Route::get('/', [PageController::class, 'index'])->name('home');  //checked
+Route::get('/banners', [BannerSliderApiController::class, 'index']);//banner route //checked
+
+Route::get('/on-trend-picks', [OnTrendPickApiController::class, 'index']);
+
+//footer route
+Route::get('/footer',[FooterApiController::class,'index' ]);
 Route::get('/history', [PageController::class, 'history'])->name('history');//checked
 Route::get('/export', [PageController::class, 'export'])->name('export');//checked
 Route::get('blogs', [PageController::class, 'blogs'])->name('blogs');//checked

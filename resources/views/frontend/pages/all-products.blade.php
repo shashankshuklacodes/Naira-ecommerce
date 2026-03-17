@@ -1,7 +1,7 @@
 @extends('layouts.masterLayout')
 
 @section('title', request()->routeIs('product.byInnercategory') ?
-    (\App\Models\InnerCategory::find(request()->route('id'))?->name ?? 'Products') . ' - ZEN-X' : 'All Products - ZEN-X')
+    (\App\Models\InnerCategory::find(request()->route('id'))?->name ?? 'Products') . ' - E-Com' : 'All Products - E-Com')
 
 @section('content')
     {{-- <div class="pt-5 pt-lg-6"></div> --}}

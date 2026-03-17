@@ -1,6 +1,6 @@
 @extends('layouts.masterLayout')
 
-@section('title', 'History - Zen-X')
+@section('title', 'History - E-Com')
 
 @section('content')
 
@@ -11,11 +11,11 @@
                        url('{{ asset('images/history-banner.jpg') }}') center/cover no-repeat;">
     <div class="d-flex flex-column justify-content-center align-items-center h-100 px-3">
         <h1 class="display-3 fw-bold mb-4" style="text-shadow: 2px 2px 10px rgba(0,0,0,0.8);">
-            Zen-X: Our Story
+            E-Com: Our Story
         </h1>
         <p class="lead fw-semibold mb-4"
            style="max-width: 700px; font-size: clamp(1rem, 1.3vw, 1.3rem); text-shadow: 1px 1px 5px rgba(0,0,0,0.7);">
-           From a bold beginning in 2015 to a global innovator, explore how Zen-X shapes the future of technology and design.
+           From a bold beginning in 2015 to a global innovator, explore how E-Com shapes the future of technology and design.
         </p>
         <a href="#milestones" class="btn btn-primary btn-lg px-5 py-3 rounded-4"
            style="font-weight: 700; background-color: #0056b3; border: 2px solid #003d80; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);">
@@ -27,7 +27,7 @@
 <!-- Milestones Section -->
 <section id="milestones" class="container py-5">
     <div class="text-center mb-5">
-        <h2 class="fw-bold text-dark mb-3" style="font-size: clamp(1.8rem, 2.5vw, 2.25rem);">Milestones of Zen-X</h2>
+        <h2 class="fw-bold text-dark mb-3" style="font-size: clamp(1.8rem, 2.5vw, 2.25rem);">Milestones of E-Com</h2>
         <div class="mx-auto mb-3" style="width: 100px; height: 4px; background-color: #007bff; border-radius: 2px;"></div>
         <p class="text-muted" style="font-size: clamp(0.9rem, 1.3vw, 1rem);">A journey of growth, innovation, and global impact.</p>
     </div>
@@ -72,7 +72,7 @@
         <h3 class="fw-bold mb-4" style="color: #333; font-size: clamp(1.5rem, 2vw, 2rem);">Our Mission</h3>
         <div class="mx-auto mb-4" style="width: 80px; height: 3px; background-color: #007bff; border-radius: 1px;"></div>
         <p class="text-muted mx-auto" style="max-width: 800px; font-size: clamp(0.9rem, 1.2vw, 1.1rem); line-height: 1.6;">
-            At Zen-X, we blend creativity and technology to inspire and empower. Guided by innovation, sustainability,
+            At E-Com, we blend creativity and technology to inspire and empower. Guided by innovation, sustainability,
             and excellence, we aim to lead globally while making a positive impact on communities.
         </p>
     </div>

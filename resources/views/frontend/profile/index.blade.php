@@ -1,6 +1,6 @@
 @extends('layouts.masterLayout')
 
-@section('title', 'My Profile - Zen-X')
+@section('title', 'My Profile - E-Com')
 
 {{-- Bootstrap Icons + Custom CSS --}}
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">

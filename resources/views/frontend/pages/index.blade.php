@@ -1,6 +1,6 @@
 @extends('layouts.masterLayout')
 
-@section('title', 'Home - Zen-X')
+@section('title', 'Home - E-Com')
 
 @section('content')
     @php $slides = \App\Models\Slider::getSlides(); @endphp

@@ -1,6 +1,6 @@
 @extends('layouts.masterLayout')
 
-@section('title', 'My Cart - Zen X')
+@section('title', 'My Cart - E-com')
 
 @section('content')
     <div class="container py-4">

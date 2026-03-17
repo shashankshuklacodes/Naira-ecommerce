@@ -185,7 +185,7 @@
                     <div class="border rounded p-4 mb-4 bg-light">
                         <h5 class="text-primary mb-3">Copyright</h5>
                         <input type="text" name="copyright" class="form-control"
-                            value="{{ old('copyright', $footer->copyright ?? '© 2025 Zen-X. All rights reserved.') }}"
+                            value="{{ old('copyright', $footer->copyright ?? '© 2025 E-Com. All rights reserved.') }}"
                             required>
                     </div>
 
